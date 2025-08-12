@@ -1,0 +1,14 @@
+{
+    "editor.formatOnSave": true,
+    "editor.fontSize": 14.8,
+    // 13,
+    "editor.fontFamily": "Courier New",
+    // "IBM Plex Mono",
+    // "editor.fontWeight": "bold",
+    // Controls the line height. Use 0 to compute the lineHeight from the fontSize.
+    // "editor.lineHeight": 24,
+    // Enables font ligatures
+    // "editor.fontLigatures": "'ss01','ss05','dlig'",
+    // Controls if file decorations should use badges.
+    // "explorer.decorations.badges": false
+}
